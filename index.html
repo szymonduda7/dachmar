@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DACHMAR, Dekarstwo i hydroizolacje | Stary Sącz, Małopolska</title>
+  <meta name="description" content="DACHMAR Marcin Mikulec. Hydroizolacja dachów płaskich, tarasów, balkonów i basenów foliami PCV/TPO oraz konstrukcje drewniane. Małopolska, Podkarpacie, Śląsk, Świętokrzyskie. Zadzwoń: 500 169 622." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 22 14h-4L12 6 6 14H2Z' fill='%231E3A5F'/%3E%3C/svg%3E" />
+
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="DACHMAR, Dekarstwo i hydroizolacje" />
+  <meta property="og:description" content="Hydroizolacja dachów płaskich, tarasów, balkonów i basenów foliami PCV/TPO oraz konstrukcje drewniane. Zadzwoń: 500 169 622." />
+  <meta property="og:image" content="images/4.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap&subset=latin,latin-ext" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#17120F',
+            red: '#1E3A5F',
+            'red-deep': '#14283F',
+            gold: '#E0A02A',
+            white: '#FFFFFF',
+            cloud: '#F5F2EC',
+            line: '#E7E2DA',
+            muted: '#6B6560',
+          },
+          fontFamily: {
+            display: ['Archivo', 'system-ui', 'sans-serif'],
+            sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+    .eyebrow {
+      font-family: '"IBM Plex Mono"', monospace; font-weight: 600;
+      letter-spacing: 0.26em; text-transform: uppercase; font-size: 0.72rem;
+    }
+    .h-display { font-family: 'Archivo', sans-serif; font-weight: 900; letter-spacing: -0.035em; line-height: 0.94; }
+
+    /* Buttons */
+    .btn { transition: transform .28s cubic-bezier(.34,1.56,.64,1), box-shadow .25s ease, background-color .2s ease, border-color .2s ease, color .2s ease; will-change: transform; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn:active { transform: translateY(0) scale(.985); }
+    .btn-red { background: #1E3A5F; box-shadow: 0 6px 16px -8px rgba(30,58,95,.55); }
+    .btn-red:hover { background: #14283F; box-shadow: 0 10px 22px -10px rgba(30,58,95,.6); }
+
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, img:focus-visible {
+      outline: 3px solid #1E3A5F; outline-offset: 3px; border-radius: 4px;
+    }
+
+    /* Card lift */
+    .card { transition: transform .28s cubic-bezier(.34,1.4,.64,1), box-shadow .28s ease, border-color .28s ease; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px -18px rgba(23,18,15,.35); }
+
+    /* Gallery carousel */
+    .gallery__wrap { display: flex; flex-direction: column; gap: 0.875rem; }
+    .gallery__viewport {
+      position: relative; overflow: hidden; width: 100%;
+      height: clamp(260px, 46vw, 560px);
+      border-radius: 1.5rem; border: 1px solid #E7E2DA; background: #F5F2EC;
+      user-select: none;
+    }
+    .gallery__track { display: flex; height: 100%; transition: transform 0.4s ease; will-change: transform; }
+    .gallery__slide { flex-shrink: 0; height: 100%; overflow: hidden; position: relative; }
+    .gallery__slide img { width: 100%; height: 100%; object-fit: contain; display: block; background: #F5F2EC; }
+    .gallery__arrow {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      width: 46px; height: 46px; border-radius: 50%;
+      background: rgba(255,255,255,0.92); border: none;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; color: #17120F; box-shadow: 0 10px 24px -12px rgba(23,18,15,.35);
+      transition: background .2s ease, color .2s ease, transform .2s ease;
+      z-index: 2;
+    }
+    .gallery__arrow:hover { background: #1E3A5F; color: #fff; transform: translateY(-50%) scale(1.08); }
+    .gallery__arrow--prev { left: 1rem; }
+    .gallery__arrow--next { right: 1rem; }
+    .gallery__counter {
+      position: absolute; bottom: 1rem; right: 1rem;
+      background: rgba(23,18,15,.6); color: #fff;
+      font-family: '"IBM Plex Mono"', monospace;
+      font-size: 0.8125rem; font-weight: 600; padding: 0.325rem 0.75rem;
+      border-radius: 100px; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+      z-index: 2; pointer-events: none;
+    }
+    .gallery__thumbs-outer { overflow: hidden; }
+    .gallery__thumbs {
+      display: flex; gap: 0.5rem; overflow-x: auto; padding-bottom: 4px;
+      scrollbar-width: thin; scrollbar-color: #E7E2DA transparent;
+    }
+    .gallery__thumbs::-webkit-scrollbar { height: 3px; }
+    .gallery__thumbs::-webkit-scrollbar-track { background: transparent; }
+    .gallery__thumbs::-webkit-scrollbar-thumb { background: #E7E2DA; border-radius: 2px; }
+    .gallery__thumb {
+      flex-shrink: 0; width: 96px; height: 68px; border-radius: 10px; overflow: hidden;
+      cursor: pointer; opacity: 0.5; border: 2px solid transparent; background: none; padding: 0;
+      transition: opacity .2s ease, border-color .2s ease, transform .2s ease;
+    }
+    .gallery__thumb:hover { opacity: 0.8; transform: translateY(-2px); }
+    .gallery__thumb.active { opacity: 1; border-color: #1E3A5F; transform: translateY(-2px); }
+    .gallery__thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    @media (max-width: 640px) {
+      .gallery__viewport { height: 56vw; min-height: 200px; }
+      .gallery__arrow { width: 36px; height: 36px; }
+      .gallery__arrow--prev { left: 0.5rem; }
+      .gallery__arrow--next { right: 0.5rem; }
+      .gallery__thumb { width: 68px; height: 48px; }
+    }
+
+    /* Reveal on scroll */
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s ease, transform .6s cubic-bezier(.22,1,.36,1); }
+    .reveal.in { opacity: 1; transform: none; }
+
+    /* Marquee */
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .drift { animation: drift 34s linear infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .drift { animation: none; }
+      .btn, .card, .gallery__track { transition: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-white text-ink font-sans antialiased selection:bg-red selection:text-white">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="fixed top-0 inset-x-0 z-50 border-b border-line bg-white/90 backdrop-blur-md">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 h-[84px] flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 shrink-0">
+        <svg viewBox="0 0 240 64" class="h-11 sm:h-12 w-auto" role="img" aria-label="DACHMAR">
+          <text x="6" y="46" font-family="Archivo, sans-serif" font-weight="900" font-size="42" letter-spacing="-1.5" fill="#17120F">DACHMAR</text>
+        </svg>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-ink/70">
+        <a href="#uslugi" class="hover:text-red transition-colors">Usługi</a>
+        <a href="#proces" class="hover:text-red transition-colors">Jak pracujemy</a>
+        <a href="#realizacje" class="hover:text-red transition-colors">Realizacje</a>
+        <a href="#dlaczego-my" class="hover:text-red transition-colors">Dlaczego my</a>
+        <a href="#kontakt" class="hover:text-red transition-colors">Kontakt</a>
+      </nav>
+
+      <a href="tel:+48500169622" class="btn btn-red hidden sm:inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-white">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="font-mono tracking-tight">500 169 622</span>
+      </a>
+      <a href="tel:+48500169622" class="btn btn-red sm:hidden inline-flex items-center justify-center rounded-full w-11 h-11 text-white" aria-label="Zadzwoń 500 169 622">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="top" class="bg-white pt-[84px]">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 pt-14 pb-16 sm:pt-20 sm:pb-20 grid lg:grid-cols-[1.05fr_0.95fr] gap-12 items-center">
+      <div>
+        <p class="eyebrow text-red flex items-center gap-3">
+          Dekarstwo i hydroizolacje · Małopolska
+        </p>
+
+        <h1 class="h-display mt-6 text-[13vw] leading-[0.92] sm:text-6xl lg:text-[4.7rem] text-ink">
+          Niezawodne dachy płaskie i tarasy
+        </h1>
+
+        <p class="mt-7 text-lg text-ink/70 leading-relaxed max-w-xl">
+          Hydroizolacja dachów płaskich, tarasów, balkonów i basenów foliami PCV i TPO, wykonana porządnie, raz a dobrze.
+          <span class="text-ink font-medium">Zespół z wieloletnim stażem w branży dekarskiej</span>, solidnie, terminowo, na najwyższej jakości materiałach.
+        </p>
+
+        <div class="mt-9 flex flex-wrap items-center gap-4">
+          <a href="tel:+48500169622" class="btn btn-red inline-flex items-center gap-2.5 rounded-full px-7 py-4 font-bold text-white text-lg">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Zadzwoń: <span class="font-mono">500 169 622</span>
+          </a>
+          <a href="#kontakt" class="btn inline-flex items-center gap-2 rounded-full px-7 py-4 font-bold text-ink border-2 border-line hover:border-red hover:text-red text-lg">
+            Poproś o wycenę
+          </a>
+        </div>
+
+        <!-- trust chips -->
+        <div class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4 text-sm">
+          <div class="text-ink/70"><span class="font-mono font-semibold text-ink">Firmy · Deweloperzy · Klienci Indywidualni</span></div>
+          <div class="h-4 w-px bg-line hidden sm:block"></div>
+          <div class="text-ink/70"><span class="font-mono font-semibold text-ink">4 województwa</span> działania</div>
+          <div class="h-4 w-px bg-line hidden sm:block"></div>
+          <div class="text-ink/70">Wycena po oględzinach</div>
+        </div>
+      </div>
+
+      <!-- hero image -->
+      <div class="relative max-w-md ml-auto">
+        <div class="overflow-hidden rounded-3xl border border-line">
+          <img src="images/1.jpg" alt="Montaż drewnianej więźby dachowej z belek" class="w-full h-full object-cover aspect-[4/3]" />
+        </div>
+        <div class="absolute -bottom-8 -left-8 sm:-left-14 sm:-bottom-12 w-40 sm:w-56 rounded-2xl border-4 border-white shadow-lg overflow-hidden rotate-[-4deg]">
+          <img src="images/4.jpg" alt="Dach płaski z obróbką blacharską kominów" class="w-full h-full object-cover aspect-square" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS STRIP (red band) ===================== -->
+  <section class="bg-red overflow-hidden">
+    <div class="whitespace-nowrap py-3.5 flex" aria-hidden="true">
+      <div class="drift flex shrink-0">
+        <span class="font-display font-800 text-xl px-8 text-white">HYDROIZOLACJA PCV/TPO</span>
+        <span class="font-display font-800 text-xl px-8 text-white/55">•</span>
+        <span class="font-display font-800 text-xl px-8 text-white">KONSTRUKCJE DREWNIANE</span>
+        <span class="font-display font-800 text-xl px-8 text-white/55">•</span>
+        <span class="font-display font-800 text-xl px-8 text-white">SZCZELNIE, RAZ A DOBRZE</span>
+        <span class="font-display font-800 text-xl px-8 text-white/55">•</span>
+        <span class="font-display font-800 text-xl px-8 text-white">DACHY PŁASKIE, TARASY, BALKONY</span>
+        <span class="font-display font-800 text-xl px-8 text-white/55">•</span>
+        <span class="font-display font-800 text-xl px-8 text-white">WIĘŹBY DACHOWE</span>
+        <span class="font-display font-800 text-xl px-8 text-white/55">•</span>
+        <span class="font-display font-800 text-xl px-8 text-white">MAŁOPOLSKA I OKOLICE</span>
+        <span class="font-display font-800 text-xl px-8 text-white/55">•</span>
+      </div>
+      <div class="drift flex shrink-0">
+        <span class="font-display font-800 text-xl px-8 text-white">HYDROIZOLACJA PCV/TPO</span>
+        <span class="font-display font-800 text-xl px-8 text-white/55">•</span>
+        <span class="font-display font-800 text-xl px-8 text-white">KONSTRUKCJE DREWNIANE</span>
+        <span class="font-display font-800 text-xl px-8 text-white/55">•</span>
+        <span class="font-display font-800 text-xl px-8 text-white">SZCZELNIE, RAZ A DOBRZE</span>
+        <span class="font-display font-800 text-xl px-8 text-white/55">•</span>
+        <span class="font-display font-800 text-xl px-8 text-white">DACHY PŁASKIE, TARASY, BALKONY</span>
+        <span class="font-display font-800 text-xl px-8 text-white/55">•</span>
+        <span class="font-display font-800 text-xl px-8 text-white">WIĘŹBY DACHOWE</span>
+        <span class="font-display font-800 text-xl px-8 text-white/55">•</span>
+        <span class="font-display font-800 text-xl px-8 text-white">MAŁOPOLSKA I OKOLICE</span>
+        <span class="font-display font-800 text-xl px-8 text-white/55">•</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== USŁUGI ===================== -->
+  <section id="uslugi" class="bg-white py-20 sm:py-28">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8">
+      <div class="reveal max-w-2xl">
+        <p class="eyebrow text-red">Zakres usług</p>
+        <h2 class="h-display mt-4 text-4xl sm:text-5xl text-ink">Wszystko, czym się zajmujemy</h2>
+        <p class="mt-5 text-ink/70 leading-relaxed">
+          Specjalizujemy się w hydroizolacji dachów płaskich, ale ogarniamy temat od podstaw,
+          od więźby dachowej po foliowanie tarasu, balkonu czy basenu.
+        </p>
+      </div>
+
+      <!-- featured two -->
+      <div class="mt-12 grid gap-5 lg:grid-cols-2">
+        <article class="card relative overflow-hidden rounded-3xl border border-line bg-white p-8 sm:p-10">
+          <span class="absolute left-0 top-0 h-full w-1.5 bg-red"></span>
+          <span class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-red/10 text-red">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s4 3.5 4 8a4 4 0 0 1-8 0c0-1.2.4-2.2.9-3-.1 1.3.6 2.2 1.6 2.4C9.6 8 10 5.5 12 2z"/><path d="M8 14a5 5 0 0 0 8 4"/><path d="M7 20h10"/></svg>
+          </span>
+          <span class="ml-3 align-middle eyebrow text-red">Specjalność</span>
+          <h3 class="font-display font-800 text-2xl sm:text-3xl text-ink mt-5">Hydroizolacja dachów płaskich PCV/TPO</h3>
+          <p class="mt-3 text-ink/70 leading-relaxed max-w-md">
+            Kompleksowa hydroizolacja dachów płaskich domów, tarasów, balkonów i basenów.
+            Zgrzewy wykonane na najwyższej jakości foliach PCV i TPO, bez przecieków.
+          </p>
+
+          <a href="uslugi/hydroizolacja-dachow-plaskich.html" class="absolute inset-0 rounded-[inherit]" aria-label="Zobacz szczegóły usługi: Hydroizolacja dachów płaskich PCV/TPO"></a>
+          <span class="relative mt-4 inline-flex items-center gap-1 text-sm font-semibold text-red">Zobacz szczegóły <span aria-hidden="true">→</span></span>
+        </article>
+
+        <article class="card relative overflow-hidden rounded-3xl border border-line bg-white p-8 sm:p-10">
+          <span class="absolute left-0 top-0 h-full w-1.5 bg-red"></span>
+          <span class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-red/10 text-red">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V10l4-3v3l4-3v3l4-3v3l4-3v14"/><path d="M4 21h16"/></svg>
+          </span>
+          <span class="ml-3 align-middle eyebrow text-red">Ciesielka dachowa</span>
+          <h3 class="font-display font-800 text-2xl sm:text-3xl text-ink mt-5">Konstrukcje drewniane</h3>
+          <p class="mt-3 text-ink/70 leading-relaxed max-w-md">
+            Więźby dachowe, zadaszenia i altany ogrodowe wykonane ręcznie i dopasowane
+            do konkretnej bryły budynku.
+          </p>
+
+          <a href="uslugi/konstrukcje-drewniane.html" class="absolute inset-0 rounded-[inherit]" aria-label="Zobacz szczegóły usługi: Konstrukcje drewniane"></a>
+          <span class="relative mt-4 inline-flex items-center gap-1 text-sm font-semibold text-red">Zobacz szczegóły <span aria-hidden="true">→</span></span>
+        </article>
+      </div>
+
+      <!-- grid of the rest -->
+      <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="card relative rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18M3 15h18"/><path d="M8 9v6M14 9v6M5 9l1-3h12l1 3"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Tarasy i balkony</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Foliowanie tarasów i balkonów systemami PCV/TPO, szczelnie przy oknach i barierkach.</p>
+
+          <a href="uslugi/tarasy-i-balkony.html" class="absolute inset-0 rounded-[inherit]" aria-label="Zobacz szczegóły usługi: Tarasy i balkony"></a>
+          <span class="relative mt-4 inline-flex items-center gap-1 text-sm font-semibold text-red">Zobacz szczegóły <span aria-hidden="true">→</span></span>
+        </article>
+        <article class="card relative rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18l-1.5 6a3 3 0 0 1-3 2.4H7.5a3 3 0 0 1-3-2.4L3 7z"/><path d="M8 16v3M16 16v3"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Baseny</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Hydroizolacja niecek basenowych foliami PCV odpornymi na chlor i promieniowanie UV.</p>
+
+          <a href="uslugi/baseny.html" class="absolute inset-0 rounded-[inherit]" aria-label="Zobacz szczegóły usługi: Baseny"></a>
+          <span class="relative mt-4 inline-flex items-center gap-1 text-sm font-semibold text-red">Zobacz szczegóły <span aria-hidden="true">→</span></span>
+        </article>
+        <article class="card relative rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21 12 4l9 17"/><path d="M7 21V12h10v9"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Więźby dachowe</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Ciesielka dachowa, konstrukcje drewniane dopasowane do projektu budynku.</p>
+
+          <a href="uslugi/wiezby-dachowe.html" class="absolute inset-0 rounded-[inherit]" aria-label="Zobacz szczegóły usługi: Więźby dachowe"></a>
+          <span class="relative mt-4 inline-flex items-center gap-1 text-sm font-semibold text-red">Zobacz szczegóły <span aria-hidden="true">→</span></span>
+        </article>
+        <article class="card relative rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Zadaszenia</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Drewniane zadaszenia tarasów, wiat i podjazdów, wykonane na wymiar.</p>
+
+          <a href="uslugi/zadaszenia.html" class="absolute inset-0 rounded-[inherit]" aria-label="Zobacz szczegóły usługi: Zadaszenia"></a>
+          <span class="relative mt-4 inline-flex items-center gap-1 text-sm font-semibold text-red">Zobacz szczegóły <span aria-hidden="true">→</span></span>
+        </article>
+        <article class="card relative rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="1"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Altany ogrodowe</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Budowa drewnianych altan ogrodowych, na wymiar i według projektu klienta.</p>
+
+          <a href="uslugi/altany-ogrodowe.html" class="absolute inset-0 rounded-[inherit]" aria-label="Zobacz szczegóły usługi: Altany ogrodowe"></a>
+          <span class="relative mt-4 inline-flex items-center gap-1 text-sm font-semibold text-red">Zobacz szczegóły <span aria-hidden="true">→</span></span>
+        </article>
+        <article class="card relative rounded-2xl border border-line bg-white p-6 hover:border-red/40">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/><path d="M3 3v18h18"/></svg>
+          </span>
+          <h3 class="font-display font-700 text-lg text-ink mt-4">Serwis i naprawy</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Przeglądy, naprawy i serwis pogwarancyjny dachów płaskich i tarasów.</p>
+
+          <a href="uslugi/serwis-i-naprawy.html" class="absolute inset-0 rounded-[inherit]" aria-label="Zobacz szczegóły usługi: Serwis i naprawy"></a>
+          <span class="relative mt-4 inline-flex items-center gap-1 text-sm font-semibold text-red">Zobacz szczegóły <span aria-hidden="true">→</span></span>
+        </article>
+      </div>
+
+      <p class="mt-6 text-sm text-muted">
+        Dodatkowo: <span class="text-ink/80 font-medium">izolacja innych obiektów budowlanych</span> wymagających pokrycia folią PCV/TPO, na indywidualne zapytanie.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== PROCES ===================== -->
+  <section id="proces" class="bg-cloud py-20 sm:py-28 border-y border-line">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8">
+      <div class="reveal max-w-2xl">
+        <p class="eyebrow text-red">Jak pracujemy</p>
+        <h2 class="h-display mt-4 text-4xl sm:text-5xl text-ink">Prosty proces do gotowego dachu</h2>
+      </div>
+
+      <ol class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <li class="reveal rounded-2xl border border-line bg-white p-7">
+          <span class="font-mono text-red text-sm font-semibold">01</span>
+          <h3 class="font-display font-700 text-xl text-ink mt-3">Kontakt</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Dzwonisz albo piszesz. Opowiadasz, co się dzieje z dachem lub tarasem, resztę ustalimy.</p>
+        </li>
+        <li class="reveal rounded-2xl border border-line bg-white p-7">
+          <span class="font-mono text-red text-sm font-semibold">02</span>
+          <h3 class="font-display font-700 text-xl text-ink mt-3">Oględziny</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Przyjeżdżamy, oglądamy dach lub taras na miejscu i doradzamy najlepsze rozwiązanie.</p>
+        </li>
+        <li class="reveal rounded-2xl border border-line bg-white p-7">
+          <span class="font-mono text-red text-sm font-semibold">03</span>
+          <h3 class="font-display font-700 text-xl text-ink mt-3">Wycena</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Dostajesz konkretną, uczciwą wycenę. Bez ukrytych kosztów.</p>
+        </li>
+        <li class="reveal rounded-2xl border border-line bg-white p-7">
+          <span class="font-mono text-red text-sm font-semibold">04</span>
+          <h3 class="font-display font-700 text-xl text-ink mt-3">Realizacja</h3>
+          <p class="mt-2 text-sm text-ink/60 leading-relaxed">Robota wykonana solidnie i na czas, a po zakończeniu porządnie posprzątane.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===================== REALIZACJE ===================== -->
+  <section id="realizacje" class="bg-white py-20 sm:py-28">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8">
+      <div class="reveal flex flex-wrap items-end justify-between gap-6">
+        <div class="max-w-2xl">
+          <p class="eyebrow text-red">Realizacje</p>
+          <h2 class="h-display mt-4 text-4xl sm:text-5xl text-ink">Prace w trakcie realizacji</h2>
+        </div>
+        <a href="#kontakt" class="text-sm font-semibold text-red hover:text-red-deep transition-colors">Chcesz taki dach? Napisz →</a>
+      </div>
+
+      <div class="reveal gallery__wrap mt-10">
+        <!-- main viewport -->
+        <div class="gallery__viewport">
+          <div class="gallery__track" id="galleryTrack">
+            <div class="gallery__slide">
+              <img src="images/1.jpg" alt="Montaż drewnianej więźby dachowej" />
+              <figcaption class="absolute bottom-3 left-3 rounded-lg bg-ink/75 px-3 py-1.5 text-xs font-semibold text-white">Montaż więźby dachowej</figcaption>
+            </div>
+            <div class="gallery__slide">
+              <img src="images/2.jpg" alt="Hydroizolacja tarasu folią PCV" />
+              <figcaption class="absolute bottom-3 left-3 rounded-lg bg-ink/75 px-3 py-1.5 text-xs font-semibold text-white">Hydroizolacja tarasu, folia PCV</figcaption>
+            </div>
+            <div class="gallery__slide">
+              <img src="images/4.jpg" alt="Dach płaski z obróbką blacharską kominów" />
+              <figcaption class="absolute bottom-3 left-3 rounded-lg bg-ink/75 px-3 py-1.5 text-xs font-semibold text-white">Dach płaski z obróbką kominów</figcaption>
+            </div>
+            <div class="gallery__slide">
+              <img src="images/3.jpg" alt="Konstrukcja szkieletowa poddasza" />
+              <figcaption class="absolute bottom-3 left-3 rounded-lg bg-ink/75 px-3 py-1.5 text-xs font-semibold text-white">Konstrukcja szkieletowa poddasza</figcaption>
+            </div>
+            <div class="gallery__slide">
+              <img src="images/5.jpg" alt="Izolacja balkonu membraną PCV" />
+              <figcaption class="absolute bottom-3 left-3 rounded-lg bg-ink/75 px-3 py-1.5 text-xs font-semibold text-white">Izolacja balkonu, folia PCV</figcaption>
+            </div>
+          </div>
+
+          <button class="gallery__arrow gallery__arrow--prev" id="gallPrev" aria-label="Poprzednie zdjęcie">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="15 18 9 12 15 6" /></svg>
+          </button>
+          <button class="gallery__arrow gallery__arrow--next" id="gallNext" aria-label="Następne zdjęcie">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6" /></svg>
+          </button>
+          <div class="gallery__counter" id="gallCounter" aria-live="polite">1 / 5</div>
+        </div>
+
+        <!-- thumbnails -->
+        <div class="gallery__thumbs-outer">
+          <div class="gallery__thumbs" id="galleryThumbs">
+            <button class="gallery__thumb" aria-label="Montaż więźby dachowej"><img src="images/1.jpg" alt="" /></button>
+            <button class="gallery__thumb" aria-label="Hydroizolacja tarasu, folia PCV"><img src="images/2.jpg" alt="" /></button>
+            <button class="gallery__thumb" aria-label="Dach płaski z obróbką kominów"><img src="images/4.jpg" alt="" /></button>
+            <button class="gallery__thumb" aria-label="Konstrukcja szkieletowa poddasza"><img src="images/3.jpg" alt="" /></button>
+            <button class="gallery__thumb" aria-label="Izolacja balkonu, folia PCV"><img src="images/5.jpg" alt="" /></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== O FIRMIE ===================== -->
+  <section id="o-firmie" class="bg-cloud py-20 sm:py-28 border-y border-line">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 grid gap-12 lg:grid-cols-[1.1fr_0.9fr] items-center">
+      <!-- left: statement -->
+      <div class="reveal">
+        <svg viewBox="0 0 240 64" class="h-12 sm:h-14 w-auto mb-6" role="img" aria-label="DACHMAR">
+          <text x="6" y="46" font-family="Archivo, sans-serif" font-weight="900" font-size="42" letter-spacing="-1.5" fill="#17120F">DACHMAR</text>
+        </svg>
+        <p class="eyebrow text-red">O firmie</p>
+        <h2 class="h-display mt-4 text-4xl sm:text-5xl text-ink">Marcin Mikulec</h2>
+        <p class="mt-3 font-mono text-xs uppercase tracking-[0.2em] text-muted">Założyciel DACHMAR · zespół z długoletnim stażem w branży</p>
+
+        <blockquote class="mt-8 pl-6 border-l-2 border-red">
+          <p class="text-xl sm:text-2xl text-ink leading-snug font-medium">
+            „Nowo powstała na rynku firma utworzona przez pracowników z długoletnim stażem w branży.
+            Świadczymy usługi dla przedsiębiorstw, deweloperów, jak również dla klientów indywidualnych.”
+          </p>
+        </blockquote>
+        <p class="mt-6 text-ink/70 leading-relaxed max-w-xl">
+          Zajmujemy się hydroizolacją dachów płaskich, tarasów, balkonów i basenów foliami PCV i TPO
+          oraz budową drewnianych więźb dachowych, zadaszeń i altan ogrodowych. Jeśli Twój dach lub taras
+          wymaga zabezpieczenia, pomożemy.
+        </p>
+
+        <a href="tel:+48500169622" class="btn btn-red mt-8 inline-flex items-center gap-2.5 rounded-full px-7 py-3.5 font-bold text-white">
+          Porozmawiajmy o Twoim dachu
+        </a>
+      </div>
+
+      <!-- right: credentials panel -->
+      <div class="reveal">
+        <div class="rounded-3xl border border-line bg-white p-8 sm:p-9">
+          <div class="grid grid-cols-2 gap-x-6 gap-y-8">
+            <div>
+              <p class="font-display font-900 text-4xl sm:text-5xl text-red leading-none">4</p>
+              <p class="text-sm text-muted mt-2">województwa działania</p>
+            </div>
+            <div>
+              <p class="font-display font-900 text-4xl sm:text-5xl text-ink leading-none">PCV/TPO</p>
+              <p class="text-sm text-muted mt-2">systemy hydroizolacji</p>
+            </div>
+            <div>
+              <p class="font-display font-900 text-4xl sm:text-5xl text-ink leading-none">11.2025</p>
+              <p class="text-sm text-muted mt-2">na rynku od</p>
+            </div>
+            <div>
+              <p class="font-display font-900 text-4xl sm:text-5xl text-red leading-none">100%</p>
+              <p class="text-sm text-muted mt-2">zaangażowania w każdy projekt</p>
+            </div>
+          </div>
+
+          <hr class="my-7 border-line" />
+
+          <ul class="space-y-3.5 text-sm text-ink/80">
+            <li class="flex items-center gap-3">
+              <span class="grid place-items-center w-6 h-6 rounded-full bg-red/10 text-red shrink-0">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+              </span>
+              Wycena po oględzinach na miejscu
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="grid place-items-center w-6 h-6 rounded-full bg-red/10 text-red shrink-0">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+              </span>
+              Praca solidnie i terminowo
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="grid place-items-center w-6 h-6 rounded-full bg-red/10 text-red shrink-0">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+              </span>
+              Po zakończeniu porządnie posprzątane
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DLACZEGO MY ===================== -->
+  <section id="dlaczego-my" class="bg-white py-20 sm:py-28">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8">
+      <div class="reveal flex flex-wrap items-end justify-between gap-6">
+        <div class="max-w-2xl">
+          <p class="eyebrow text-red">Dlaczego my</p>
+          <h2 class="h-display mt-4 text-4xl sm:text-5xl text-ink">Świeża firma, doświadczone ręce</h2>
+        </div>
+        <div class="flex items-center gap-4 rounded-2xl border border-line bg-cloud px-5 py-4">
+          <span class="grid place-items-center w-11 h-11 rounded-full bg-red/10 text-red shrink-0">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s4 3.5 4 8a4 4 0 0 1-8 0c0-1.2.4-2.2.9-3-.1 1.3.6 2.2 1.6 2.4C9.6 8 10 5.5 12 2z"/><path d="M8 14a5 5 0 0 0 8 4"/><path d="M7 20h10"/></svg>
+          </span>
+          <div class="text-sm">
+            <p class="font-semibold text-ink">Nowa firma na rynku</p>
+            <p class="text-muted">Bądź naszą pierwszą opinią w Google</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 columns-1 sm:columns-2 lg:columns-3 gap-5 [column-fill:_balance]">
+        <figure class="reveal card mb-5 break-inside-avoid rounded-2xl border border-line bg-white p-6 hover:border-red/30">
+          <span class="grid place-items-center w-10 h-10 rounded-full bg-red/10 text-red">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </span>
+          <figcaption class="font-display font-700 text-ink mt-3">Wieloletnie doświadczenie ekipy</figcaption>
+          <blockquote class="mt-2 text-ink/70 leading-relaxed text-[0.95rem]">Choć firma jest nowa na rynku, tworzą ją dekarze z długoletnim stażem w branży.</blockquote>
+        </figure>
+        <figure class="reveal card mb-5 break-inside-avoid rounded-2xl border border-line bg-white p-6 hover:border-red/30">
+          <span class="grid place-items-center w-10 h-10 rounded-full bg-red/10 text-red">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <figcaption class="font-display font-700 text-ink mt-3">Materiały klasy premium</figcaption>
+          <blockquote class="mt-2 text-ink/70 leading-relaxed text-[0.95rem]">Pracujemy na foliach PCV i TPO uznanych producentów, szczelnie i na lata.</blockquote>
+        </figure>
+        <figure class="reveal card mb-5 break-inside-avoid rounded-2xl border border-line bg-white p-6 hover:border-red/30">
+          <span class="grid place-items-center w-10 h-10 rounded-full bg-red/10 text-red">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </span>
+          <figcaption class="font-display font-700 text-ink mt-3">Uczciwa wycena</figcaption>
+          <blockquote class="mt-2 text-ink/70 leading-relaxed text-[0.95rem]">Konkretna oferta po oględzinach na miejscu, bez ukrytych kosztów.</blockquote>
+        </figure>
+        <figure class="reveal card mb-5 break-inside-avoid rounded-2xl border-2 border-red/25 bg-white p-6">
+          <span class="grid place-items-center w-10 h-10 rounded-full bg-red/10 text-red">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+          </span>
+          <figcaption class="font-display font-700 text-ink mt-3">Firmy, deweloperzy, klienci indywidualni</figcaption>
+          <blockquote class="mt-2 text-ink/70 leading-relaxed text-[0.95rem]">Realizujemy zlecenia dla przedsiębiorstw, deweloperów oraz klientów indywidualnych.</blockquote>
+        </figure>
+        <figure class="reveal card mb-5 break-inside-avoid rounded-2xl border border-line bg-white p-6 hover:border-red/30">
+          <span class="grid place-items-center w-10 h-10 rounded-full bg-red/10 text-red">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 4 5.7 4 9s-1.5 6.5-4 9c-2.5-2.5-4-5.7-4-9s1.5-6.5 4-9z"/></svg>
+          </span>
+          <figcaption class="font-display font-700 text-ink mt-3">Szeroki zasięg działania</figcaption>
+          <blockquote class="mt-2 text-ink/70 leading-relaxed text-[0.95rem]">Realizacje w województwach małopolskim, podkarpackim, śląskim i świętokrzyskim.</blockquote>
+        </figure>
+        <figure class="reveal card mb-5 break-inside-avoid rounded-2xl border border-line bg-white p-6 hover:border-red/30">
+          <span class="grid place-items-center w-10 h-10 rounded-full bg-red/10 text-red">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+          </span>
+          <figcaption class="font-display font-700 text-ink mt-3">Porządek po robocie</figcaption>
+          <blockquote class="mt-2 text-ink/70 leading-relaxed text-[0.95rem]">Po zakończeniu prac zostawiamy uprzątnięty plac budowy.</blockquote>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== KONTAKT ===================== -->
+  <section id="kontakt" class="bg-cloud py-20 sm:py-28 border-t border-line">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8">
+      <div class="reveal max-w-2xl">
+        <p class="eyebrow text-red">Kontakt</p>
+        <h2 class="h-display mt-4 text-4xl sm:text-5xl text-ink">Zadzwoń, razem ustalimy szczegóły</h2>
+        <p class="mt-5 text-ink/70 leading-relaxed max-w-xl">
+          Koszt ustalamy indywidualnie, po obejrzeniu dachu wysyłamy konkretną ofertę.
+          Najszybciej złapiesz nas telefonicznie.
+        </p>
+      </div>
+
+      <div class="reveal mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <a href="tel:+48500169622" class="card group rounded-2xl border border-line bg-white p-6 hover:border-red/50">
+          <span class="grid place-items-center w-12 h-12 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          <p class="text-xs text-muted mt-3">Telefon</p>
+          <p class="font-mono text-lg font-semibold text-ink group-hover:text-red transition-colors">500 169 622</p>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Moszczenica+Ni%C5%BCna+265%2C+33-340+Stary+S%C4%85cz" target="_blank" rel="noopener" class="card group rounded-2xl border border-line bg-white p-6 hover:border-red/50">
+          <span class="grid place-items-center w-12 h-12 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <p class="text-xs text-muted mt-3">Adres</p>
+          <p class="text-sm font-medium text-ink leading-snug group-hover:text-red transition-colors">Moszczenica Niżna 265<br/>33-340 Stary Sącz</p>
+        </a>
+        <div class="rounded-2xl border border-line bg-white p-6">
+          <span class="grid place-items-center w-12 h-12 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </span>
+          <p class="text-xs text-muted mt-3">Godziny</p>
+          <p class="text-sm font-medium text-ink leading-snug">Pon–Pt: 07:00–17:00<br/>Sob–Niedz.: nieczynne</p>
+        </div>
+        <div class="rounded-2xl border border-line bg-white p-6">
+          <span class="grid place-items-center w-12 h-12 rounded-xl bg-red/10 text-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <p class="text-xs text-muted mt-3">Teren działania</p>
+          <p class="text-sm font-medium text-ink leading-snug">Małopolska, Podkarpacie,<br/>Śląsk, Świętokrzyskie</p>
+        </div>
+      </div>
+
+      <div class="reveal mt-8 flex flex-wrap items-center gap-5">
+        <a href="tel:+48500169622" class="btn btn-red inline-flex items-center gap-2.5 rounded-full px-7 py-4 font-bold text-white text-lg">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Zadzwoń: <span class="font-mono">500 169 622</span>
+        </a>
+        <p class="text-sm text-muted">Oddzwonimy i omówimy szczegóły.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-white border-t border-line py-12">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-8">
+        <div class="flex items-center gap-4">
+          <svg viewBox="0 0 240 64" class="h-14 w-auto" role="img" aria-label="DACHMAR">
+              <text x="6" y="46" font-family="Archivo, sans-serif" font-weight="900" font-size="42" letter-spacing="-1.5" fill="#17120F">DACHMAR</text>
+          </svg>
+          <div class="text-sm text-muted">
+            <p class="text-ink font-semibold">DACHMAR Marcin Mikulec</p>
+            <p>Dekarstwo i hydroizolacje · Małopolska</p>
+          </div>
+        </div>
+        <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
+          <a href="#uslugi" class="hover:text-red transition-colors">Usługi</a>
+          <a href="#proces" class="hover:text-red transition-colors">Jak pracujemy</a>
+          <a href="#realizacje" class="hover:text-red transition-colors">Realizacje</a>
+          <a href="#dlaczego-my" class="hover:text-red transition-colors">Dlaczego my</a>
+          <a href="#kontakt" class="hover:text-red transition-colors">Kontakt</a>
+        </nav>
+        <a href="tel:+48500169622" class="font-mono text-lg font-semibold text-ink hover:text-red transition-colors">500 169 622</a>
+      </div>
+      <div class="mt-10 pt-6 border-t border-line flex flex-col sm:flex-row justify-between gap-2 text-xs text-muted">
+        <p>&copy; 2026 DACHMAR Marcin Mikulec · Moszczenica Niżna 265, 33-340 Stary Sącz · NIP 7342596399</p>
+        <p>Solidnie. Szczelnie. Na lata.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+    // Fallback so content is never stuck hidden if the observer misses an element
+    window.addEventListener('load', () => {
+      setTimeout(() => document.querySelectorAll('.reveal:not(.in)').forEach((el) => el.classList.add('in')), 800);
+    });
+
+    // Gallery carousel
+    (function () {
+      const track = document.getElementById('galleryTrack');
+      if (!track) return;
+
+      const viewport = track.parentElement;
+      const slides = track.querySelectorAll('.gallery__slide');
+      const total = slides.length;
+      const thumbsEl = document.getElementById('galleryThumbs');
+      const thumbs = thumbsEl.querySelectorAll('.gallery__thumb');
+      const counter = document.getElementById('gallCounter');
+      const prevBtn = document.getElementById('gallPrev');
+      const nextBtn = document.getElementById('gallNext');
+      let current = 0;
+
+      function fixSlideWidths() {
+        const w = viewport.offsetWidth;
+        slides.forEach((s) => { s.style.width = w + 'px'; s.style.minWidth = w + 'px'; });
+      }
+
+      function goTo(idx) {
+        current = (idx + total) % total;
+        track.style.transform = `translateX(-${current * viewport.offsetWidth}px)`;
+        counter.textContent = `${current + 1} / ${total}`;
+        thumbs.forEach((t, i) => t.classList.toggle('active', i === current));
+        if (thumbs[current]) thumbs[current].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+      }
+
+      requestAnimationFrame(() => {
+        fixSlideWidths();
+        track.style.transform = 'translateX(0)';
+        counter.textContent = `1 / ${total}`;
+        thumbs[0].classList.add('active');
+      });
+
+      window.addEventListener('resize', () => {
+        fixSlideWidths();
+        track.style.transition = 'none';
+        track.style.transform = `translateX(-${current * viewport.offsetWidth}px)`;
+        requestAnimationFrame(() => { track.style.transition = ''; });
+      }, { passive: true });
+
+      prevBtn.addEventListener('click', () => goTo(current - 1));
+      nextBtn.addEventListener('click', () => goTo(current + 1));
+      thumbs.forEach((t, i) => t.addEventListener('click', () => goTo(i)));
+
+      // touch / swipe
+      let gx = 0, gy = 0, horizLocked = false;
+      viewport.addEventListener('touchstart', (e) => {
+        gx = e.changedTouches[0].clientX;
+        gy = e.changedTouches[0].clientY;
+        horizLocked = false;
+      }, { passive: true });
+      viewport.addEventListener('touchmove', (e) => {
+        const dx = Math.abs(e.changedTouches[0].clientX - gx);
+        const dy = Math.abs(e.changedTouches[0].clientY - gy);
+        if (!horizLocked && dx > dy && dx > 5) horizLocked = true;
+        if (horizLocked) e.preventDefault();
+      }, { passive: false });
+      viewport.addEventListener('touchend', (e) => {
+        if (!horizLocked) return;
+        const d = gx - e.changedTouches[0].clientX;
+        if (Math.abs(d) > 40) d > 0 ? goTo(current + 1) : goTo(current - 1);
+        horizLocked = false;
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (document.activeElement.tagName === 'INPUT' || document.activeElement.tagName === 'TEXTAREA') return;
+        if (e.key === 'ArrowLeft') goTo(current - 1);
+        if (e.key === 'ArrowRight') goTo(current + 1);
+      });
+    })();
+  </script>
+</body>
+</html>

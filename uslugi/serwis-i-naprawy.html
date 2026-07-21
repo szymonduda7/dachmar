@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Serwis i naprawy dachów płaskich | DACHMAR</title>
+  <meta name="description" content="Przeglądy, naprawy i serwis pogwarancyjny dachów płaskich i tarasów." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 22 14h-4L12 6 6 14H2Z' fill='%231E3A5F'/%3E%3C/svg%3E" />
+
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="Serwis i naprawy dachów płaskich | DACHMAR" />
+  <meta property="og:description" content="Przeglądy, naprawy i serwis pogwarancyjny dachów płaskich i tarasów." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap&subset=latin,latin-ext" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#17120F',
+            red: '#1E3A5F',
+            'red-deep': '#14283F',
+            gold: '#E0A02A',
+            white: '#FFFFFF',
+            cloud: '#F5F2EC',
+            line: '#E7E2DA',
+            muted: '#6B6560',
+          },
+          fontFamily: {
+            display: ['Archivo', 'system-ui', 'sans-serif'],
+            sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+    .eyebrow {
+      font-family: '"IBM Plex Mono"', monospace; font-weight: 600;
+      letter-spacing: 0.26em; text-transform: uppercase; font-size: 0.72rem;
+    }
+    .h-display { font-family: 'Archivo', sans-serif; font-weight: 900; letter-spacing: -0.035em; line-height: 0.94; }
+
+    .btn { transition: transform .28s cubic-bezier(.34,1.56,.64,1), box-shadow .25s ease, background-color .2s ease, border-color .2s ease, color .2s ease; will-change: transform; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn:active { transform: translateY(0) scale(.985); }
+    .btn-red { background: #1E3A5F; box-shadow: 0 6px 16px -8px rgba(30,58,95,.55); }
+    .btn-red:hover { background: #14283F; box-shadow: 0 10px 22px -10px rgba(30,58,95,.6); }
+
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, img:focus-visible {
+      outline: 3px solid #1E3A5F; outline-offset: 3px; border-radius: 4px;
+    }
+
+    .card { transition: transform .28s cubic-bezier(.34,1.4,.64,1), box-shadow .28s ease, border-color .28s ease; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px -18px rgba(23,18,15,.35); }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn, .card { transition: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-white text-ink font-sans antialiased selection:bg-red selection:text-white">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="fixed top-0 inset-x-0 z-50 border-b border-line bg-white/90 backdrop-blur-md">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 h-[84px] flex items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-3 shrink-0">
+        <svg viewBox="0 0 240 64" class="h-11 sm:h-12 w-auto" role="img" aria-label="DACHMAR">
+          <text x="6" y="46" font-family="Archivo, sans-serif" font-weight="900" font-size="42" letter-spacing="-1.5" fill="#17120F">DACHMAR</text>
+        </svg>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-ink/70">
+        <a href="../index.html#uslugi" class="hover:text-red transition-colors">Usługi</a>
+        <a href="../index.html#proces" class="hover:text-red transition-colors">Jak pracujemy</a>
+        <a href="../index.html#realizacje" class="hover:text-red transition-colors">Realizacje</a>
+        <a href="../index.html#dlaczego-my" class="hover:text-red transition-colors">Dlaczego my</a>
+        <a href="../index.html#kontakt" class="hover:text-red transition-colors">Kontakt</a>
+      </nav>
+
+      <a href="tel:+48500169622" class="btn btn-red hidden sm:inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-white">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="font-mono tracking-tight">500 169 622</span>
+      </a>
+      <a href="tel:+48500169622" class="btn btn-red sm:hidden inline-flex items-center justify-center rounded-full w-11 h-11 text-white" aria-label="Zadzwoń 500 169 622">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="bg-white pt-[84px]">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 pt-10 pb-16 sm:pt-14 sm:pb-20">
+      <a href="../index.html#uslugi" class="inline-flex items-center gap-2 text-sm font-semibold text-muted hover:text-red transition-colors">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Wszystkie usługi
+      </a>
+
+      <div class="mt-6 max-w-2xl">
+        <div>
+          <p class="eyebrow text-red">Utrzymanie</p>
+          <h1 class="h-display mt-4 text-4xl sm:text-5xl lg:text-[3.6rem] text-ink">Serwis i naprawy</h1>
+          <p class="mt-6 text-lg text-ink/70 leading-relaxed max-w-xl">Przeglądy, naprawy i serwis pogwarancyjny dachów płaskich i tarasów — także tych wykonanych przez inne firmy.</p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="tel:+48500169622" class="btn btn-red inline-flex items-center gap-2.5 rounded-full px-7 py-4 font-bold text-white text-lg">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Zadzwoń: <span class="font-mono">500 169 622</span>
+            </a>
+            <a href="../index.html#kontakt" class="btn inline-flex items-center gap-2 rounded-full px-7 py-4 font-bold text-ink border-2 border-line hover:border-red hover:text-red text-lg">
+              Poproś o wycenę
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ZAKRES ===================== -->
+  <section class="bg-cloud py-16 sm:py-20 border-y border-line">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 grid gap-12 lg:grid-cols-[1.1fr_0.9fr]">
+      <div>
+        <p class="eyebrow text-red">Co obejmuje usługa</p>
+        <h2 class="h-display mt-4 text-3xl sm:text-4xl text-ink">Zakres prac</h2>
+        <ul class="mt-8 space-y-4">
+          <li class="flex items-start gap-3">
+            <span class="grid place-items-center w-6 h-6 rounded-full bg-red/10 text-red shrink-0 mt-0.5">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+            </span>
+            <span class="text-ink/80">Przegląd stanu technicznego pokrycia</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="grid place-items-center w-6 h-6 rounded-full bg-red/10 text-red shrink-0 mt-0.5">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+            </span>
+            <span class="text-ink/80">Lokalizacja i naprawa przecieków</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="grid place-items-center w-6 h-6 rounded-full bg-red/10 text-red shrink-0 mt-0.5">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+            </span>
+            <span class="text-ink/80">Naprawa obróbek blacharskich kominów i attyk</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="grid place-items-center w-6 h-6 rounded-full bg-red/10 text-red shrink-0 mt-0.5">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+            </span>
+            <span class="text-ink/80">Serwis pogwarancyjny wykonanych realizacji</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="rounded-3xl border border-line bg-white p-8 sm:p-9 h-fit">
+        <p class="eyebrow text-red">Dla kogo</p>
+        <p class="mt-3 text-ink/70 leading-relaxed">Właściciele dachów płaskich i tarasów wymagających przeglądu lub naprawy, również po innych wykonawcach.</p>
+        <hr class="my-6 border-line" />
+        <p class="eyebrow text-red">Materiały</p>
+        <p class="mt-3 text-ink/70 leading-relaxed">Materiały dobierane do istniejącego pokrycia, zgodne z systemem PCV/TPO.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== POWIĄZANE ===================== -->
+  <section class="bg-white py-16 sm:py-20">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8">
+      <p class="eyebrow text-red">Zobacz też</p>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2">
+        <a href="hydroizolacja-dachow-plaskich.html" class="card rounded-2xl border border-line bg-white p-6 hover:border-red/40 flex items-center justify-between gap-4">
+          <span class="font-display font-700 text-lg text-ink">Hydroizolacja dachów płaskich PCV/TPO</span>
+          <span class="text-red text-xl">→</span>
+        </a>
+        <a href="tarasy-i-balkony.html" class="card rounded-2xl border border-line bg-white p-6 hover:border-red/40 flex items-center justify-between gap-4">
+          <span class="font-display font-700 text-lg text-ink">Tarasy i balkony</span>
+          <span class="text-red text-xl">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section class="bg-cloud py-16 sm:py-20 border-t border-line">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 flex flex-wrap items-center justify-between gap-8">
+      <div>
+        <h2 class="h-display text-3xl sm:text-4xl text-ink">Zadzwoń, ustalimy termin oględzin</h2>
+        <p class="mt-3 text-ink/70">Koszt ustalamy indywidualnie, po obejrzeniu dachu wysyłamy konkretną ofertę.</p>
+      </div>
+      <a href="tel:+48500169622" class="btn btn-red inline-flex items-center gap-2.5 rounded-full px-7 py-4 font-bold text-white text-lg shrink-0">
+        Zadzwoń: <span class="font-mono">500 169 622</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-white border-t border-line py-12">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-8">
+        <div class="flex items-center gap-4">
+          <svg viewBox="0 0 240 64" class="h-14 w-auto" role="img" aria-label="DACHMAR">
+              <text x="6" y="46" font-family="Archivo, sans-serif" font-weight="900" font-size="42" letter-spacing="-1.5" fill="#17120F">DACHMAR</text>
+          </svg>
+          <div class="text-sm text-muted">
+            <p class="text-ink font-semibold">DACHMAR Marcin Mikulec</p>
+            <p>Dekarstwo i hydroizolacje · Małopolska</p>
+          </div>
+        </div>
+        <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
+          <a href="../index.html#uslugi" class="hover:text-red transition-colors">Usługi</a>
+          <a href="../index.html#proces" class="hover:text-red transition-colors">Jak pracujemy</a>
+          <a href="../index.html#realizacje" class="hover:text-red transition-colors">Realizacje</a>
+          <a href="../index.html#dlaczego-my" class="hover:text-red transition-colors">Dlaczego my</a>
+          <a href="../index.html#kontakt" class="hover:text-red transition-colors">Kontakt</a>
+        </nav>
+        <a href="tel:+48500169622" class="font-mono text-lg font-semibold text-ink hover:text-red transition-colors">500 169 622</a>
+      </div>
+      <div class="mt-10 pt-6 border-t border-line flex flex-col sm:flex-row justify-between gap-2 text-xs text-muted">
+        <p>&copy; 2026 DACHMAR Marcin Mikulec · Moszczenica Niżna 265, 33-340 Stary Sącz · NIP 7342596399</p>
+        <p>Solidnie. Szczelnie. Na lata.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
